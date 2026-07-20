@@ -1,0 +1,3 @@
+ChEMBL3842
+6501 IC50 values in database
+4288 unique values for model
